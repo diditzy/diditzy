@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @diditzy
+- 👋 Hi, I’m Radit Alfa Anugerah Bombing
 - 👀 I’m interested in Web development and software engineer
 - 🌱 I’m currently learning C,Java,PHP
 - 📫 How to reach me ...
