@@ -30,7 +30,7 @@ const radit = {
   pronouns: "he/him",
   role: ["Fullstack Web Dev", "Software Engineer"],
   currentlyDoing: [
-    "🎓 Surviving CS classes & sharpening software fundamentals",
+    "🎓 Surviving classes & sharpening software fundamentals",
     "🚀 Shipping offline-first PWAs & fullstack apps with TypeScript",
     "📱 Exploring Android (Kotlin), desktop apps (Tauri) & DevOps",
   ],
